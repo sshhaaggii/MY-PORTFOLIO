@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SHAGITHIYAN N | Machine Learning & AI Specialist</title>
+  <meta name="description"
+    content="Portfolio of Shagithiyan N - Machine Learning Engineer, AI Specialist, and B.Tech AI & Data Science Scholar." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Sacramento&family=Space+Mono:wght@400;700&family=Syne:wght@700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Preloader Screen -->
+  <div id="preloader">
+    <div class="loader-content">
+      <div class="spinner"></div>
+      <div class="progress-text" id="progress-text">0%</div>
+      <div class="progress-bar-container">
+        <div class="progress-bar" id="progress-bar"></div>
+      </div>
+      <p class="loader-sub">Loading...</p>
+    </div>
+  </div>
+
+  <!-- Minimalist Scroll Progress Indicator line at top -->
+  <div id="scroll-progress"></div>
+
+  <!-- Navbar (Fixed Top Header) -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#" class="brand-logo">
+        <span class="brand-name">SHAGITHIYAN N</span>
+        <span class="brand-title">MACHINE LEARNING</span>
+      </a>
+
+      <nav class="nav-links" id="nav-menu">
+        <a href="#hero" class="nav-link active">Home</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#education-skills" class="nav-link">Education & Skills</a>
+        <a href="#experience" class="nav-link">Research & Experience</a>
+        <a href="#process" class="nav-link">Process</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn-primary-sm" id="btn-open-resume-top">
+          <i class="fa-solid fa-file-pdf"></i> Resume
+        </button>
+      </div>
+
+      <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Scroll Height Track (Preserved for scroll animation duration) -->
+  <div id="scroll-track"></div>
+
+  <!-- Sticky Canvas Stage (Preserved canvas background) -->
+  <main id="stage">
+    <canvas id="hero-canvas"></canvas>
+    <div class="stage-overlay-vignette"></div>
+  </main>
+
+  <!-- Main Content Overlay Layer -->
+  <div class="content-overlay">
+
+    <!-- HERO SECTION -->
+    <section id="hero" class="hero-section">
+      <!-- Watermark Giant Typography in Background -->
+      <div class="hero-watermark">PORTFOLIO</div>
+
+      <div class="hero-container">
+        <div class="hero-content">
+          <div class="hello-accent">Hello, I'm</div>
+          <h1 class="hero-name">SHAGITHIYAN N</h1>
+          <h2 class="hero-role">MACHINE LEARNING & AI / DATA SCIENCE</h2>
+
+          <div class="hero-tags">
+            <span class="tag-pill outline"><i class="fa-solid fa-graduation-cap"></i> SIMATS ENGINEERING</span>
+          </div>
+
+          <div class="hero-buttons">
+            <a href="#projects" class="btn-primary">
+              View Selected Projects <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-side">
+
+
+          <!-- Quick Stats Grid -->
+          <div class="hero-stats-grid">
+            <div class="stat-card">
+              <div class="stat-number" data-target="4">4+</div>
+              <div class="stat-label">RESEARCH PAPERS</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number" data-target="6">6+</div>
+              <div class="stat-label">PROJECTS COMPLETED</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">8.54</div>
+              <div class="stat-label">CURRENT CGPA</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number" data-target="2">2+</div>
+              <div class="stat-label">AI INTERNSHIPS</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SELECTED PROJECTS SECTION -->
+    <section id="projects" class="section-container">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">PORTFOLIO</span>
+          <h2 class="section-title">SELECTED PROJECTS</h2>
+        </div>
+        <div class="project-filters">
+          <button class="filter-btn active" data-filter="all">All Projects</button>
+          <button class="filter-btn" data-filter="aiml">AI / ML & CNN</button>
+          <button class="filter-btn" data-filter="security">Security & Data</button>
+          <button class="filter-btn" data-filter="web">Web & Apps</button>
+        </div>
+      </div>
+
+      <div class="projects-grid" id="projects-grid">
+        <!-- Project 1 -->
+        <article class="project-card" data-category="aiml">
+          <div class="card-image-wrap">
+            <img src="assets/cancer_detection.webp" alt="Endoscopic Cancer Detection CNN" class="card-img" />
+            <span class="project-num">01</span>
+            <div class="card-overlay">
+              <button class="btn-card-view" data-project="1">View Case Study <i
+                  class="fa-solid fa-arrow-right"></i></button>
+            </div>
+          </div>
+          <div class="card-content">
+            <div class="card-meta">
+              <span class="card-cat">AI / ML & CNN</span>
+              <a href="https://github.com/sshhaaggii/Projects-Detection-of-stomach-cancer-using-endoscopic-images-to-training-model-of-CNN-.git" target="_blank" class="card-github"><i
+                  class="fa-brands fa-github"></i> GitHub</a>
+            </div>
+            <h3 class="card-title">Detection of Stomach Cancer via Endoscopic Images (CNN)</h3>
+            <p class="card-desc">Deep Convolutional Neural Network (CNN) model trained on endoscopic medical imagery for
+              automated lesion identification and early-stage cancer classification.</p>
+            <div class="card-tech">
+              <span>Python</span> <span>TensorFlow</span> <span>CNN</span> <span>Medical Imaging</span>
+              <span>OpenCV</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 5 -->
+        <article class="project-card" data-category="security aiml">
+          <div class="card-image-wrap">
+            <img src="assets/financial_aadhaar.webp" alt="Financial Aadhaar Intelligent Credit Approval"
+              class="card-img" />
+            <span class="project-num">02</span>
+            <div class="card-overlay">
+              <button class="btn-card-view" data-project="5">View Case Study <i
+                  class="fa-solid fa-arrow-right"></i></button>
+            </div>
+          </div>
+          <div class="card-content">
+            <div class="card-meta">
+              <span class="card-cat">Financial AI & Data Science</span>
+              <a href="https://github.com/sshhaaggii/Financial-Aadhaar-From-Credit-Rejection-to-Intelligent-Approval-app.git" target="_blank" class="card-github"><i
+                  class="fa-brands fa-github"></i> GitHub</a>
+            </div>
+            <h3 class="card-title">Financial Aadhaar: From Rejection to Intelligent Credit Approval</h3>
+            <p class="card-desc">Machine learning financial risk assessment system transforming credit rejections into
+              automated, risk-indexed approval workflows using alternative financial data points.</p>
+            <div class="card-tech">
+              <span>Financial ML</span> <span>Credit Scoring</span> <span>Decision Trees</span> <span>Data Mining</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 6 -->
+        <article class="project-card" data-category="web aiml">
+          <div class="card-image-wrap">
+            <img src="assets/emergency_app.webp" alt="AI Multilingual Emergency Mobile App" class="card-img" />
+            <span class="project-num">03</span>
+            <div class="card-overlay">
+              <button class="btn-card-view" data-project="6">View Case Study <i
+                  class="fa-solid fa-arrow-right"></i></button>
+            </div>
+          </div>
+          <div class="card-content">
+            <div class="card-meta">
+              <span class="card-cat">Mobile & Generative AI</span>
+              <a href="https://github.com/sshhaaggii" target="_blank" class="card-github"><i
+                  class="fa-brands fa-github"></i> GitHub</a>
+            </div>
+            <h3 class="card-title">AI-Powered Multilingual Emergency Assistance Mobile APP</h3>
+            <p class="card-desc">Cross-platform emergency response application delivering instant voice-to-text, sign
+              language camera parsing, and multi-language dispatch alerts in critical scenarios.</p>
+            <div class="card-tech">
+              <span>Mobile App</span> <span>Generative AI</span> <span>Speech Recognition</span> <span>Emergency
+                API</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- EDUCATION & SKILLS SECTION -->
+    <section id="education-skills" class="section-container">
+      <div class="grid-2-col">
+
+        <!-- Left: Education & Certifications -->
+        <div class="glass-card">
+          <div class="card-header-line">
+            <span class="badge-red">ACADEMICS</span>
+            <h2 class="sub-section-title">EDUCATION & CERTIFICATIONS</h2>
+          </div>
+
+          <div class="edu-item">
+            <div class="edu-years">2023 – 2027</div>
+            <h3 class="edu-degree">B. Tech in Artificial Intelligence and Data Science</h3>
+            <div class="edu-school">Saveetha Institute of Medical and Technical Sciences (SIMATS)</div>
+            <div class="edu-score"><i class="fa-solid fa-star red-icon"></i> Current CGPA: <strong>8.54</strong></div>
+          </div>
+
+          <div class="certifications-block">
+            <div class="cert-heading-row">
+              <h4 class="cert-heading"><i class="fa-solid fa-certificate red-icon"></i> Professional Certifications</h4>
+            </div>
+
+            <div class="cert-card">
+              <div class="cert-icon"><i class="fa-database fa-solid"></i></div>
+              <div class="cert-body">
+                <h5 class="cert-title">Oracle Database SQL Certified Specialist</h5>
+                <p class="cert-desc">SQL querying, DDL/DML execution, complex joins, subqueries, relational database
+                  architecture, and schema design.</p>
+              </div>
+              <button type="button" class="btn-cert-view" data-cert="sql">
+                <i class="fa-solid fa-eye"></i> View
+              </button>
+            </div>
+
+            <div class="cert-card">
+              <div class="cert-icon"><i class="fa-brands fa-java"></i></div>
+              <div class="cert-body">
+                <h5 class="cert-title">Oracle JAVA Certified Specialist</h5>
+                <p class="cert-desc">Object-oriented programming in Java, data structures, algorithms, exception
+                  handling, and multi-threaded applications.</p>
+              </div>
+              <button type="button" class="btn-cert-view" data-cert="java">
+                <i class="fa-solid fa-eye"></i> View
+              </button>
+            </div>
+
+            <div class="cert-card">
+              <div class="cert-icon"><i class="fa-solid fa-chart-pie"></i></div>
+              <div class="cert-body">
+                <h5 class="cert-title">GenAI Powered Data Analytics Job Simulation — TATA</h5>
+                <p class="cert-desc">Generative AI data analytics, predictive insights, business intelligence reporting,
+                  and automated data visualization workflows.</p>
+              </div>
+              <button type="button" class="btn-cert-view" data-cert="tata">
+                <i class="fa-solid fa-eye"></i> View
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Technical Skills Grid -->
+        <div class="glass-card">
+          <div class="card-header-line">
+            <span class="badge-red">EXPERTISE</span>
+            <h2 class="sub-section-title">TECHNICAL SKILLS</h2>
+          </div>
+
+          <div class="skills-group">
+            <h4 class="skill-cat-title"><i class="fa-solid fa-code red-icon"></i> Programming Languages</h4>
+            <div class="skill-pills">
+              <span class="skill-tag highlighted"><i class="fa-brands fa-python"></i> PYTHON</span>
+              <span class="skill-tag highlighted"><i class="fa-brands fa-java"></i> JAVA</span>
+              <span class="skill-tag">C</span>
+              <span class="skill-tag">C++</span>
+              <span class="skill-tag">MySQL / DBMS</span>
+            </div>
+          </div>
+
+          <div class="skills-group">
+            <h4 class="skill-cat-title"><i class="fa-solid fa-brain red-icon"></i> AI / Machine Learning & Deep Learning
+            </h4>
+            <div class="skill-pills">
+              <span class="skill-tag highlighted">Convolutional Neural Networks (CNN)</span>
+              <span class="skill-tag highlighted">Mathematics for Machine Learning</span>
+              <span class="skill-tag highlighted">Generative AI & LLMs</span>
+              <span class="skill-tag highlighted">RAG</span>
+              <span class="skill-tag">Prompt Engineering</span>
+              <span class="skill-tag">Computer Vision</span>
+              <span class="skill-tag">Data Preprocessing</span>
+              <span class="skill-tag">Model Evaluation</span>
+            </div>
+          </div>
+
+          <div class="skills-group">
+            <h4 class="skill-cat-title"><i class="fa-solid fa-gears red-icon"></i> Tools & Methodologies</h4>
+            <div class="skill-pills">
+              <span class="skill-tag">Google Colab</span>
+              <span class="skill-tag">Jupyter Notebook</span>
+              <span class="skill-tag">Scikit-Learn</span>
+              <span class="skill-tag">OpenCV</span>
+              <span class="skill-tag">Pandas & NumPy</span>
+              <span class="skill-tag">Oracle SQL Developer</span>
+              <span class="skill-tag">Git / GitHub</span>
+              <span class="skill-tag">Chatbot Automation</span>
+            </div>
+          </div>
+
+          <div class="skills-group">
+            <h4 class="skill-cat-title"><i class="fa-solid fa-users red-icon"></i> Soft Skills & Leadership</h4>
+            <div class="skill-pills">
+              <span class="skill-tag glow">Communication</span>
+              <span class="skill-tag glow">Teamwork & Collaboration</span>
+              <span class="skill-tag glow">Research Writing</span>
+              <span class="skill-tag glow">Problem Solving</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- RESEARCH & INTERNSHIPS SECTION -->
+    <section id="experience" class="section-container">
+      <div class="section-header center">
+        <span class="section-tag">ACHIEVEMENTS</span>
+        <h2 class="section-title">RESEARCH, PUBLICATIONS & INTERNSHIPS</h2>
+      </div>
+
+      <div class="grid-2-col">
+
+        <!-- Research Publications Column -->
+        <div class="glass-card">
+          <div class="card-header-line">
+            <i class="fa-solid fa-scroll red-icon lg"></i>
+            <h3 class="card-title">Research & Publications</h3>
+          </div>
+
+          <div class="publication-highlight">
+            <div class="pub-badge"><i class="fa-solid fa-trophy"></i> AWARD WINNER</div>
+            <h4 class="pub-title">Best Presentation / Best Content Award</h4>
+            <div class="pub-org">IRAJ International Conference — Cochin, India (February 2025)</div>
+            <p class="pub-desc">Awarded top honors for "Detection of Human Behavior Using AI-Enhanced Convolutional
+              Neural Network (CNN) and Support Vector Machines (SVM)" at the international conference.</p>
+          </div>
+
+          <div class="pub-item">
+            <div class="pub-icon"><i class="fa-solid fa-file-lines"></i></div>
+            <div>
+              <h4 class="pub-title">Star Submit Research Papers (4 Papers)</h4>
+              <p class="pub-desc">Submitted 4 research papers focusing on detailed comparative performance analyses
+                across diverse machine learning algorithms and neural architectures.</p>
+            </div>
+          </div>
+
+          <div class="pub-item">
+            <div class="pub-icon"><i class="fa-solid fa-laptop-code"></i></div>
+            <div>
+              <h4 class="pub-title">State Level Technical Hackathons</h4>
+              <p class="pub-desc">Active participant and hackathon volunteer at Vel Tech, Meenakshi Engineering College,
+                and Saveetha Engineering College (SEC).</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Internship Experience Timeline Column -->
+        <div class="glass-card">
+          <div class="card-header-line">
+            <i class="fa-solid fa-briefcase red-icon lg"></i>
+            <h3 class="card-title">Internship Experience</h3>
+          </div>
+
+          <div class="timeline">
+            <!-- Internship 1 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-date">August 2025 – September 2025 (3 Months)</span>
+                <h4 class="timeline-role">Machine Learning Intern</h4>
+                <div class="timeline-company">Pantech E-Learning</div>
+                <ul class="timeline-list">
+                  <li>Gained foundational knowledge of core Machine Learning algorithms and data handling pipelines.
+                  </li>
+                  <li>Collected, curated, and preprocessed medical/image datasets for training Convolutional Neural
+                    Network (CNN) models.</li>
+                  <li>Implemented and evaluated CNN architectures for image classification tasks, improving model
+                    accuracy and validation metrics.</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Internship 2 -->
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-date">December 2025 – February 2026 (2 Months)</span>
+                <h4 class="timeline-role">Prompt Engineering Intern</h4>
+                <div class="timeline-company">GenLab IB</div>
+                <ul class="timeline-list">
+                  <li>Applied advanced prompt engineering techniques to optimize Large Language Model (LLM) outputs and
+                    agentic workflows.</li>
+                  <li>Built interactive Generative AI chatbots and intelligent automation systems to streamline user
+                    interactions.</li>
+                  <li>Hands-on experience with prompt chains, context optimization, and AI model tuning.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- WORK PROCESS SECTION -->
+    <section id="process" class="section-container">
+      <div class="grid-process-layout">
+        <!-- Left Column: Process Steps 01 - 05 -->
+        <div class="process-left">
+          <span class="section-tag">METHODOLOGY</span>
+          <h2 class="section-title">WORK PROCESS</h2>
+
+          <div class="process-steps-list">
+            <div class="step-card">
+              <div class="step-number">01</div>
+              <div class="step-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+              <div class="step-info">
+                <h3 class="step-name">DISCOVER</h3>
+                <p class="step-desc">Understanding problem domain, user requirements, data sources, and business
+                  objectives.</p>
+              </div>
+            </div>
+
+            <div class="step-card">
+              <div class="step-number">02</div>
+              <div class="step-icon"><i class="fa-solid fa-lightbulb"></i></div>
+              <div class="step-info">
+                <h3 class="step-name">IDEATE & PREPROCESS</h3>
+                <p class="step-desc">Data cleaning, feature engineering, exploratory data analysis, and model
+                  architecture planning.</p>
+              </div>
+            </div>
+
+            <div class="step-card">
+              <div class="step-number">03</div>
+              <div class="step-icon"><i class="fa-solid fa-pen-ruler"></i></div>
+              <div class="step-info">
+                <h3 class="step-name">MODEL & TRAIN</h3>
+                <p class="step-desc">Building CNN/ML algorithms, hyperparameter tuning, model training, and performance
+                  validation.</p>
+              </div>
+            </div>
+
+            <div class="step-card">
+              <div class="step-number">04</div>
+              <div class="step-icon"><i class="fa-solid fa-code"></i></div>
+              <div class="step-info">
+                <h3 class="step-name">DEVELOP & INTEGRATE</h3>
+                <p class="step-desc">Connecting ML backend models with web/mobile interfaces and responsive user
+                  experiences.</p>
+              </div>
+            </div>
+
+            <div class="step-card">
+              <div class="step-number">05</div>
+              <div class="step-icon"><i class="fa-solid fa-paper-plane"></i></div>
+              <div class="step-info">
+                <h3 class="step-name">DELIVER & OPTIMIZE</h3>
+                <p class="step-desc">Testing, evaluating accuracy metrics, deploying live applications, and continuous
+                  optimization.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Red Quote Card -->
+        <div class="process-right">
+          <div class="quote-card-red">
+            <div class="quote-mark">“</div>
+            <p class="quote-text">
+              Good AI is not just about how complex the model is, but how effectively it solves human
+              problems and delivers actionable intelligence.
+            </p>
+            <div class="quote-signature">
+              <div class="sig-name">Shagithiyan N</div>
+              <div class="sig-title">Machine Learning & AI Specialist</div>
+            </div>
+
+            <div class="quote-cta-box">
+              <p class="cta-mini-text">LET'S CREATE SOMETHING GREAT TOGETHER.</p>
+              <a href="#contact" class="btn-white"><i class="fa-solid fa-paper-plane"></i> Get In Touch</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT & WORK TOGETHER SECTION -->
+    <section id="contact" class="section-container">
+      <div class="grid-2-col">
+
+        <!-- Left: Contact Details & Links -->
+        <div>
+          <span class="section-tag">CONNECT</span>
+          <h2 class="section-title">LET'S WORK TOGETHER <span class="red-sparkle">✦</span></h2>
+          <p class="contact-lead-text">
+            I am currently open for Machine Learning roles, AI research collaborations, and innovative project
+            opportunities. Feel free to reach out directly or send a message.
+          </p>
+
+          <div class="contact-links-stack">
+            <a href="mailto:nithiyashagi@gmail.com" class="contact-link-item">
+              <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div>
+                <div class="contact-label">EMAIL ME</div>
+                <div class="contact-val">nithiyashagi@gmail.com</div>
+              </div>
+            </a>
+
+            <a href="tel:9361384115" class="contact-link-item">
+              <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+              <div>
+                <div class="contact-label">PHONE / WHATSAPP</div>
+                <div class="contact-val">+91 9361384115</div>
+              </div>
+            </a>
+
+            <div class="contact-link-item">
+              <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div>
+                <div class="contact-label">LOCATION</div>
+                <div class="contact-val">Chennai, Tamil Nadu, India</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="social-links-row">
+            <a href="https://github.com/sshhaaggii" target="_blank" rel="noopener" class="social-btn" title="GitHub"><i
+                class="fa-brands fa-github"></i> GitHub</a>
+            <a href="https://www.linkedin.com/in/shagithiyan-n-0397072b3" target="_blank" rel="noopener"
+              class="social-btn" title="LinkedIn"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+            <a href="https://leetcode.com/u/shagithiyan_25/" target="_blank" rel="noopener" class="social-btn"
+              title="LeetCode"><i class="fa-solid fa-code"></i> LeetCode</a>
+          </div>
+
+          <div class="availability-pill">
+            <i class="fa-solid fa-circle-check"></i> Available for Remote & On-Site Projects
+          </div>
+        </div>
+
+        <!-- Right: Contact Form & Resume Download Actions -->
+        <div class="glass-card">
+          <h3 class="card-title margin-bottom"><i class="fa-solid fa-paper-plane red-icon"></i> Send a Message</h3>
+
+          <form id="contact-form" class="contact-form">
+            <div class="form-group">
+              <label for="user-name">Your Name</label>
+              <input type="text" id="user-name" name="name" required placeholder="John Doe" />
+            </div>
+
+            <div class="form-group">
+              <label for="user-email">Your Email</label>
+              <input type="email" id="user-email" name="email" required placeholder="john@example.com" />
+            </div>
+
+            <div class="form-group">
+              <label for="user-message">Message</label>
+              <textarea id="user-message" name="message" rows="4" required
+                placeholder="Discussing a project, opportunity, or collaboration..."></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary full-width">
+              <span>Send Message</span> <i class="fa-solid fa-paper-plane"></i>
+            </button>
+            <p class="form-status" id="form-status" aria-live="polite"></p>
+          </form>
+
+          <div class="form-divider"><span>OR QUICK ACTIONS</span></div>
+
+          <div class="action-buttons-grid">
+            <button class="btn-secondary" id="btn-view-resume-modal">
+              <i class="fa-solid fa-eye"></i> View Resume
+            </button>
+            <button class="btn-primary-sm red-bg" id="btn-download-resume-pdf">
+              <i class="fa-solid fa-download"></i> Download Resume
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-left">
+          <div class="footer-brand">SHAGITHIYAN N</div>
+          <p class="footer-copy">© 2026 Shagithiyan N. Built with Machine Learning & AI Precision.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#hero">Back to Top <i class="fa-solid fa-arrow-up"></i></a>
+        </div>
+      </div>
+    </footer>
+
+  </div><!-- /content-overlay -->
+
+  <!-- RESUME MODAL -->
+  <div class="modal-backdrop" id="resume-modal">
+    <div class="modal-card resume-modal-card">
+      <button class="modal-close" id="close-resume-modal">&times;</button>
+
+      <div class="resume-paper" id="resume-printable-area">
+        <header class="resume-header">
+          <h1>SHAGITHIYAN N</h1>
+          <div class="resume-subtitle">MACHINE LEARNING</div>
+          <div class="resume-contact-bar">
+            <span><i class="fa-solid fa-phone"></i> 9361384115</span>
+            <a href="mailto:nithiyashagi@gmail.com"><i class="fa-solid fa-envelope"></i> nithiyashagi@gmail.com</a>
+            <a href="https://www.linkedin.com/in/shagithiyan-n-0397072b3" target="_blank" rel="noopener"><i
+                class="fa-brands fa-linkedin"></i> LinkedIn</a>
+            <a href="https://leetcode.com/u/shagithiyan_25/" target="_blank" rel="noopener"><i
+                class="fa-solid fa-code"></i> LeetCode</a>
+            <a href="https://github.com/sshhaaggii" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i>
+              GitHub</a>
+          </div>
+        </header>
+
+        <section class="resume-sec">
+          <h3>OBJECTIVE</h3>
+          <p>Driven B.Tech Artificial Intelligence and Data Science student at Saveetha Institute of Medical and
+            Technical Sciences (SIMATS), with a strong interest in Machine Learning, Deep Learning, Computer Vision, and
+            Data Analysis. Passionate about developing AI-driven applications and intelligent solutions to solve
+            problems. Interested in Python programming, data-driven technologies, and AI model development.
+            Eager to apply technical knowledge through hands-on projects, continuously explore emerging technologies,
+            and pursue a career as an AI/ML Engineer.</p>
+        </section>
+
+        <section class="resume-sec">
+          <h3>EDUCATION</h3>
+          <div class="resume-flex-row">
+            <div>
+              <strong>B. Tech Artificial Intelligence and Data Science</strong><br>
+              Saveetha Institute of Medical and Technical Sciences
+            </div>
+            <div class="resume-right">
+              2023 - 2027<br>
+              <strong>Current CGPA: 8.54</strong>
+            </div>
+          </div>
+        </section>
+
+        <section class="resume-sec">
+          <h3>TECHNICAL SKILLS</h3>
+          <p><strong>Programming Languages:</strong> C, C++, PYTHON, JAVA, MySQL</p>
+          <p><strong>AI/ML:</strong> Mathematics for Machine Learning, Data Preprocessing, Computer Vision, RAG</p>
+          <p><strong>Tools Used:</strong> Google Colab, Git, GitHub, Jupyter Notebook</p>
+        </section>
+
+        <section class="resume-sec">
+          <h3>RESEARCH & PUBLICATIONS</h3>
+          <ul>
+            <li>Submitted 4 papers to Star Submit focusing on comparisons of different ML algorithms.</li>
+            <li><strong>Best presentation / Best content award</strong> - IRAJ International Conference, Cochin, India
+              (February 2025) — <em>Detection of Human Behavior Using AI-Enhanced Convolutional Neural Network (CNN) and
+                Support Vector Machines (SVM)</em>.</li>
+          </ul>
+        </section>
+
+        <section class="resume-sec">
+          <h3>PROJECTS</h3>
+          <ul>
+            <li><strong>Detection of stomach cancer using endoscopic images to train model of CNN</strong> | <a
+                href="https://github.com/sshhaaggii/Projects-Detection-of-stomach-cancer-using-endoscopic-images-to-training-model-of-CNN-.git" target="_blank" rel="noopener">GitHub</a></li>
+            <li><strong>AI-Powered Multilingual Emergency Assistance System with Sign Language Input</strong> | <a
+                href="https://github.com/sshhaaggii" target="_blank" rel="noopener">GitHub</a></li>
+            <li><strong>Financial Aadhaar: From Credit Rejection to Intelligent Approval</strong> | <a
+                href="https://github.com/sshhaaggii/Financial-Aadhaar-From-Credit-Rejection-to-Intelligent-Approval-app.git" target="_blank" rel="noopener">GitHub</a></li>
+            <li><strong>Secure Chat Application With end-to-end Encryption</strong> | <a
+                href="https://github.com/sshhaaggii" target="_blank" rel="noopener">GitHub</a></li>
+          </ul>
+        </section>
+
+        <section class="resume-sec">
+          <h3>INTERNSHIP EXPERIENCE</h3>
+          <div class="resume-job">
+            <div class="resume-flex-row">
+              <strong>Machine Learning Intern – Pantech E-Learning</strong>
+              <span>August 2025 – September 2025 (3 months)</span>
+            </div>
+            <p>Acquired basic knowledge regarding Machine Learning concepts. Gathered and prepared the dataset to be
+              used for training the Convolutional Neural Network (CNN) model. Trained the CNN algorithm to carry out
+              operations such as image classification.</p>
+          </div>
+
+          <div class="resume-job">
+            <div class="resume-flex-row">
+              <strong>Prompt Engineering Internship – GenLab IB</strong>
+              <span>December 2025 – February 2026 (2 months)</span>
+            </div>
+            <p>Utilized prompt engineering skills to make AI respond effectively, improve the user's experience, and
+              develop AI applications, including practical exposure to Generative AI, chatbots, and automation tools.
+            </p>
+          </div>
+        </section>
+
+        <section class="resume-sec">
+          <h3>CERTIFICATIONS & EXTRA-CURRICULAR ACTIVITIES</h3>
+          <ul>
+            <li><strong>Oracle Database SQL Certified Specialist</strong> — SQL querying, DDL/DML, joins, subqueries,
+              and schema design.</li>
+            <li><strong>Oracle JAVA Certified Specialist</strong> — JAVA.</li>
+            <li><strong>GenAI Powered Data Analytics Job Simulation</strong> — TATA.</li>
+            <li>Technical Hackathons — Vel Tech &amp; Meenakshi Engineering College (State Level) &amp; SEC (Saveetha
+              Engineering College).</li>
+            <li>Active volunteer in Tech fests and hackathons.</li>
+          </ul>
+        </section>
+
+        <div class="resume-modal-actions">
+          <a href="assets/resume/Shagithiyan_N_Resume.pdf" download="Shagithiyan_N_Resume.pdf" class="btn-primary">
+            <i class="fa-solid fa-download"></i> Download PDF Resume
+          </a>
+          <a href="assets/resume/Shagithiyan_N_Resume.pdf" target="_blank" rel="noopener" class="btn-primary-sm">
+            <i class="fa-solid fa-up-right-from-square"></i> Open Original PDF
+          </a>
+          <button class="btn-primary-sm" id="btn-print-resume">
+            <i class="fa-solid fa-print"></i> Print
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROJECT DETAIL MODAL -->
+  <div class="modal-backdrop" id="project-modal">
+    <div class="modal-card project-modal-card">
+      <button class="modal-close" id="close-project-modal">&times;</button>
+      <div id="project-modal-body">
+        <!-- Dynamic content injected via JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- CERTIFICATION DETAIL MODAL -->
+  <div class="modal-backdrop" id="cert-modal">
+    <div class="modal-card cert-modal-card">
+      <button class="modal-close" id="close-cert-modal" aria-label="Close certification modal">&times;</button>
+      <div class="cert-modal-tabs" id="cert-modal-tabs">
+        <button type="button" class="cert-tab-btn" data-cert="sql">Oracle Database SQL</button>
+        <button type="button" class="cert-tab-btn" data-cert="java">Oracle Java SE 11</button>
+        <button type="button" class="cert-tab-btn" data-cert="tata">TATA GenAI Analytics</button>
+      </div>
+      <div id="cert-modal-body">
+        <!-- Dynamic content injected via JS -->
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
